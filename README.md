@@ -25,7 +25,7 @@ Tableau | Data Analytics | Business Intelligence | KPI Reporting | Data Visualiz
 
 ## Interactive Dashboards
 
-[View the full interactive project on Tableau Public](https://public.tableau.com/app/profile/giannis.dimitriadis/viz/Tableau_17367039777390/Story1)
+[View the full interactive project on Tableau Public](https://public.tableau.com/app/profile/giannis.dimitriadis/viz/AutomotiveSalesAnalysis_17961429380140/AutomotiveSalesAnalysis)
 
 ## Project Presentation
 
