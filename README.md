@@ -30,3 +30,12 @@ Tableau | Data Analytics | Business Intelligence | KPI Reporting | Data Visualiz
 ## Project Presentation
 
 The PDF presentation included in this repository provides a visual overview of the dashboards and analysis.
+
+
+## Data Source
+
+- **Source:** Kaggle
+- **Dataset:** Historical Vehicle Sales Data
+- **Dataset Size:** 558K+ records
+- **Time Period:** Up to 2015
+- **Geographic Coverage:** United States
